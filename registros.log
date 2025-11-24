@@ -1,0 +1,43 @@
+2025-11-24 20:03:23,517 - INFO - ====== WebDriver manager ======
+2025-11-24 20:03:24,293 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-24 20:03:24,612 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-24 20:03:24,914 - INFO - Driver [C:\Users\jvcarneiro\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-24 20:03:25,992 - INFO - Iniciando o navegador Chrome.
+2025-11-24 20:03:27,806 - INFO - Navegador iniciado com sucesso.
+2025-11-24 20:03:27,848 - INFO - Texto inserido com sucesso no campo de login.
+2025-11-24 20:03:27,882 - INFO - Texto inserido com sucesso no campo de senha.
+2025-11-24 20:03:27,939 - INFO - Botão de login clicado com sucesso.
+2025-11-24 20:03:30,058 - INFO - \u2705 Screenshot salvo em: prints\victoroliveira@unitins.br.png
+2025-11-24 20:03:30,070 - INFO - Código de erro capturado: Usuário ou senha incorretos (Código: PA05)
+2025-11-24 20:03:37,173 - INFO - Navegador fechado com sucesso.
+2025-11-24 20:06:09,865 - INFO - ====== WebDriver manager ======
+2025-11-24 20:06:10,687 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-24 20:06:11,001 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-24 20:06:11,317 - INFO - Driver [C:\Users\jvcarneiro\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-24 20:06:12,391 - INFO - Iniciando o navegador Chrome.
+2025-11-24 20:06:14,175 - INFO - Navegador iniciado com sucesso.
+2025-11-24 20:06:14,216 - INFO - Texto inserido com sucesso no campo de login.
+2025-11-24 20:06:14,256 - INFO - Texto inserido com sucesso no campo de senha.
+2025-11-24 20:06:14,325 - INFO - Botão de login clicado com sucesso.
+2025-11-24 20:06:16,502 - INFO - \u2705 Screenshot salvo em: prints\erro-usuario-invalido.png
+2025-11-24 20:06:23,633 - INFO - Navegador fechado com sucesso.
+2025-11-24 20:06:27,707 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C0DDDF0E10>: Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente')': /session/efbabe85b6c327bcda2d1b08fd325c4e/element
+2025-11-24 20:06:31,824 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C0DDDF16D0>: Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente')': /session/efbabe85b6c327bcda2d1b08fd325c4e/element
+2025-11-24 20:06:35,894 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C0DDDDC510>: Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente')': /session/efbabe85b6c327bcda2d1b08fd325c4e/element
+2025-11-24 20:06:39,980 - ERROR - Ocorreu um erro: HTTPConnectionPool(host='localhost', port=59238): Max retries exceeded with url: /session/efbabe85b6c327bcda2d1b08fd325c4e/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C0DDDDD480>: Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente'))
+2025-11-24 20:06:44,078 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C0DDDB9D90>: Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente')': /session/efbabe85b6c327bcda2d1b08fd325c4e
+2025-11-24 20:06:48,174 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C0DDD8ACF0>: Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente')': /session/efbabe85b6c327bcda2d1b08fd325c4e
+2025-11-24 20:06:52,265 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C0DDD8B020>: Failed to establish a new connection: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente')': /session/efbabe85b6c327bcda2d1b08fd325c4e
+2025-11-24 20:06:56,363 - INFO - Navegador fechado com sucesso.
+2025-11-24 20:07:51,269 - INFO - ====== WebDriver manager ======
+2025-11-24 20:07:52,058 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-24 20:07:52,373 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-24 20:07:52,694 - INFO - Driver [C:\Users\jvcarneiro\.wdm\drivers\chromedriver\win64\142.0.7444.175\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-24 20:07:53,829 - INFO - Iniciando o navegador Chrome.
+2025-11-24 20:07:55,489 - INFO - Navegador iniciado com sucesso.
+2025-11-24 20:07:55,541 - INFO - Texto inserido com sucesso no campo de login.
+2025-11-24 20:07:55,578 - INFO - Texto inserido com sucesso no campo de senha.
+2025-11-24 20:07:55,642 - INFO - Botão de login clicado com sucesso.
+2025-11-24 20:07:57,758 - INFO - \u2705 Screenshot salvo em: prints\erro-login-errado.png
+2025-11-24 20:07:57,773 - INFO - Código de erro capturado: Usuário ou senha incorretos. (Código: PA04)
+2025-11-24 20:08:04,907 - INFO - Navegador fechado com sucesso.
